@@ -1,0 +1,38 @@
+# Core Data Science
+numpy
+pandas
+scipy
+
+# ML
+scikit-learn
+xgboost
+joblib
+
+# Data preprocessing
+category_encoders
+
+# FastAPI backend
+fastapi
+uvicorn
+
+# API testing / requests
+requests
+
+# Streamlit frontend
+streamlit
+
+# Visualization (optional but useful)
+matplotlib
+seaborn
+
+# Model evaluation
+imbalanced-learn
+
+# Utils
+python-dotenv
+pydantic
+
+# Logging (optional but good for production)
+loguru
+
+flask
